@@ -1,0 +1,6 @@
+Model,Validation F1,Accuracy,Precision,Recall,F1,Train seconds
+Logistic Regression,0.9792,0.9819,0.9823,0.9813,0.9817,0.4
+Naive Bayes,0.9342,0.9355,0.9345,0.9357,0.935,0.0
+Decision Tree,0.9425,0.9429,0.9428,0.942,0.9423,25.5
+Random Forest,0.9785,0.9788,0.9793,0.9779,0.9786,46.9
+SVM,0.9845,0.9888,0.9888,0.9886,0.9887,2.2

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fake News Detection System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<main>
+  <h1>Fake News Detection System</h1>
+  <h2>Enter News Article or Title Here</h2>
+  <div class="row">
+    <textarea id="news" rows="4" placeholder="Paste a headline or article..."></textarea>
+    <button id="btn">Analyze</button>
+  </div>
+  <p class="note">This model classifies writing patterns. It does not verify whether a claim is true.</p>
+
+  <h3>Reasoning Explanation</h3>
+  <div class="card">
+    <div class="result">
+      <div>
+        <h2 id="label">Prediction: -</h2>
+        <p id="explain">Enter some text and press Analyze.</p>
+        <ul id="words"></ul>
+      </div>
+      <div id="donut"><span id="conf">-</span></div>
+    </div>
+  </div>
+
+  <h3>Dashboard</h3>
+  <div class="grid">
+    <div class="card"><h4>Model F1-score (%)</h4><div id="f1"></div></div>
+    <div class="card"><h4>Training data</h4><div id="classes"></div></div>
+    <div class="card"><h4>Test set confidence</h4><div id="confidence"></div></div>
+    <div class="card"><h4>Your predictions</h4><div id="summary"></div></div>
+  </div>
+  <p class="note">Selected model: {{ stats.best }}. Powered by Flask.</p>
+</main>
+<script>const STATS = {{ stats | tojson }};</script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

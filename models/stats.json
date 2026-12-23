@@ -1,0 +1,1 @@
+{"best": "SVM", "f1": {"Logistic Regression": 98.17, "Naive Bayes": 93.5, "Decision Tree": 94.23, "Random Forest": 97.86, "SVM": 98.87}, "classes": {"Fake": 17444, "Real": 20983}, "confidence": {"50-60%": 55, "60-70%": 66, "70-80%": 89, "80-90%": 183, "90-100%": 7293}}
